@@ -1,0 +1,7 @@
+{
+  "powershell.scriptAnalysis.settings": {
+    "Rules": {
+      "PSUseApprovedVerbs": false
+    }
+  }
+}
